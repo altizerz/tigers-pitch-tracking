@@ -1,0 +1,8 @@
+split,value,pitches,rv_diff_per_100,runs_vs_league
+total,all,288,-4.2,-12.2
+group,Breaking,65,-4.2,-2.7
+group,Fastball,176,-4.0,-7.0
+group,Offspeed,47,-5.4,-2.5
+count,even,140,-2.6,-3.6
+count,hitter ahead,79,-4.3,-3.4
+count,pitcher ahead,69,-7.5,-5.2
